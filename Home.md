@@ -4,6 +4,14 @@
 # Incremental Game
 
 ### Content Version History
+
+----
+
+| Time  | Ver | Author | Changes |
+| ------------- | ------------- | ------------- | ------------- |
+| 14-10-2021 | 0.0 | Ficky | Initial Document |
+| 15-10-2021 | 0.1 | Ficky | Push |
+
 ## **1. Introduction**
 _Incremental Game_ merupakan sebuah game yang bertujuan untuk menghasilkan poin/uang yang banyak dengan cara mengklik objek pada game tersebut untuk membuka _resource_. _Incremental Gam_e disebut juga game _clicker_, dan juga menggunakan fitur _auto collect system_ yang mana ketika _player_ merasa lelah atau jenuh maka fitur ini akan bekerja secara otomatis untuk mengumpulkan poin/uang dalam game tersebut. 
 
@@ -25,12 +33,33 @@ Pada game ini saya mengimplementasikan fitur-fitur sebagai berikut:
 
 ### **2.2. Tools Used**
 
+----
+
+| User  | Tools | Use |
+| ------------- | ------------- | ------------- |
+| Program | Unity | Unity 2018.3.3f |
+| Service | Firebase | 8.3.0 |
+
 ### **2.3. Engines & Middleware**
 _Incremental Game_ ini dibuat menggunakan Unity Engine 2D dan menggunakan firebase sebagai basis datanya.
 
 ### **2.4. File Format**
 
+----
+
+| File type  | Extension | Description |
+| ------------- | ------------- | ------------- |
+| Assets | .png | Gambar yang digunakan dalam pembuatan game |
+| Scripts | .cs | Skrip koding yang digunakan dalam pembuatan game |
+
 ### **2.5. Technical Code**
+
+----
+
+| Type | Description |
+| ------------- | ------------- |
+| Platform | Android Mobile |
+| Programming language | C# |
 
 #### 2.5.1. Technical specification
 
