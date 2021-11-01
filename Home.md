@@ -88,6 +88,8 @@ Diagram _class_ untuk menggambarkan fitur yang ada dalam game.
 ### **4.2. Activity Diagram**
 Diagram aktivitas untuk menggambarkan alur permainan dalam _Incremental Game_.
 
+![](https://drive.google.com/file/d/1ecYgTucZItgiv-eBvrh0gDPEbJkfS1GC/view?usp=sharing)
+
 ## **5. Administrative Data**
 
 ### **5.1. Firebase**
